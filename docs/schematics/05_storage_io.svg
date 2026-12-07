@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="666" style="background:#f7f5f2">
+<text x="40" y="28" font-size="18" font-family="sans-serif" font-weight="bold" fill="#222">05_storage_io · 引脚/网络对照</text>
+<rect x="40" y="40" width="120" height="210" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J9  microSD 推拉座</text>
+<text x="152" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">DAT0</text>
+<line x1="160" y1="78" x2="174" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D0</text>
+<text x="152" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">DAT1</text>
+<line x1="160" y1="96" x2="174" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="100" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D1</text>
+<text x="152" y="118" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">DAT2</text>
+<line x1="160" y1="114" x2="174" y2="114" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="118" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D2</text>
+<text x="152" y="136" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">DAT3</text>
+<line x1="160" y1="132" x2="174" y2="132" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="136" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D3</text>
+<text x="152" y="154" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">CLK</text>
+<line x1="160" y1="150" x2="174" y2="150" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="154" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_CK</text>
+<text x="152" y="172" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">CMD</text>
+<line x1="160" y1="168" x2="174" y2="168" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="172" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_CMD</text>
+<text x="152" y="190" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">CD</text>
+<line x1="160" y1="186" x2="174" y2="186" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="190" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SD_CD</text>
+<text x="152" y="208" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VDD</text>
+<line x1="160" y1="204" x2="174" y2="204" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="208" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="152" y="226" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VSS</text>
+<line x1="160" y1="222" x2="174" y2="222" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="226" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<text x="152" y="244" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">SHIELD</text>
+<line x1="160" y1="240" x2="174" y2="240" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="244" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="342.2" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="402.2" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R23  10k</text>
+<text x="454.2" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="462.2" y1="78" x2="476.2" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="480.2" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_CMD</text>
+<text x="454.2" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="462.2" y1="96" x2="476.2" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="480.2" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<rect x="644.4" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="704.4" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R24  10k</text>
+<text x="756.4" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="764.4" y1="78" x2="778.4" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="782.4" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D0</text>
+<text x="756.4" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="764.4" y1="96" x2="778.4" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="782.4" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<rect x="939.78" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="999.78" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R25  10k</text>
+<text x="1051.78" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1059.78" y1="78" x2="1073.78" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1077.78" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D1</text>
+<text x="1051.78" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1059.78" y1="96" x2="1073.78" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1077.78" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<rect x="1235.1599999999999" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1295.1599999999999" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R26  10k</text>
+<text x="1347.1599999999999" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1355.1599999999999" y1="78" x2="1369.1599999999999" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1373.1599999999999" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D2</text>
+<text x="1347.1599999999999" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1355.1599999999999" y1="96" x2="1369.1599999999999" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1373.1599999999999" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<rect x="40" y="300" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R27  10k</text>
+<text x="152" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="160" y1="338" x2="174" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="342" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D3</text>
+<text x="152" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="160" y1="356" x2="174" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="360" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<rect x="335.38" y="300" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="395.38" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R28  10k</text>
+<text x="447.38" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="455.38" y1="338" x2="469.38" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="342" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SD_CD</text>
+<text x="447.38" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="455.38" y1="356" x2="469.38" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="360" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<rect x="603.48" y="300" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="663.48" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C51  10µF</text>
+<text x="715.48" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="723.48" y1="338" x2="737.48" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="741.48" y="342" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="715.48" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="723.48" y1="356" x2="737.48" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="741.48" y="360" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="857.94" y="300" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="917.94" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C52  100nF</text>
+<text x="969.94" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="977.94" y1="338" x2="991.94" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="995.94" y="342" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="969.94" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="977.94" y1="356" x2="991.94" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="995.94" y="360" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="1112.4" y="300" width="120" height="138" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1172.4" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J1  GPS+罗盘 6P</text>
+<text x="1224.4" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1232.4" y1="338" x2="1246.4" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1250.4" y="342" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V5P</text>
+<text x="1224.4" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1232.4" y1="356" x2="1246.4" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1250.4" y="360" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART1_TX</text>
+<text x="1224.4" y="378" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">3</text>
+<line x1="1232.4" y1="374" x2="1246.4" y2="374" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1250.4" y="378" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART1_RX</text>
+<text x="1224.4" y="396" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">4</text>
+<line x1="1232.4" y1="392" x2="1246.4" y2="392" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1250.4" y="396" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C2_SCL</text>
+<text x="1224.4" y="414" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">5</text>
+<line x1="1232.4" y1="410" x2="1246.4" y2="410" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1250.4" y="414" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C2_SDA</text>
+<text x="1224.4" y="432" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">6</text>
+<line x1="1232.4" y1="428" x2="1246.4" y2="428" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1250.4" y="432" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="40" y="488" width="120" height="102" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="506" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J2  ELRS 4P</text>
+<text x="152" y="530" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="160" y1="526" x2="174" y2="526" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="530" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V5P</text>
+<text x="152" y="548" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="160" y1="544" x2="174" y2="544" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="548" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<text x="152" y="566" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">3</text>
+<line x1="160" y1="562" x2="174" y2="562" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="566" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART2_TX</text>
+<text x="152" y="584" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">4</text>
+<line x1="160" y1="580" x2="174" y2="580" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="584" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART2_RX</text>
+<rect x="335.38" y="488" width="120" height="138" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="395.38" y="506" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J3  光流 6P</text>
+<text x="447.38" y="530" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="455.38" y1="526" x2="469.38" y2="526" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="530" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3S</text>
+<text x="447.38" y="548" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="455.38" y1="544" x2="469.38" y2="544" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="548" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<text x="447.38" y="566" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">3</text>
+<line x1="455.38" y1="562" x2="469.38" y2="562" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="566" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI3_SCK</text>
+<text x="447.38" y="584" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">4</text>
+<line x1="455.38" y1="580" x2="469.38" y2="580" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="584" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI3_MISO</text>
+<text x="447.38" y="602" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">5</text>
+<line x1="455.38" y1="598" x2="469.38" y2="598" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="602" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI3_MOSI</text>
+<text x="447.38" y="620" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">6</text>
+<line x1="455.38" y1="616" x2="469.38" y2="616" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="620" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">FLOW_CS</text>
+<rect x="630.76" y="488" width="120" height="102" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="690.76" y="506" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J4  激光 4P</text>
+<text x="742.76" y="530" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="750.76" y1="526" x2="764.76" y2="526" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="530" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3S</text>
+<text x="742.76" y="548" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="750.76" y1="544" x2="764.76" y2="544" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="548" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<text x="742.76" y="566" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">3</text>
+<line x1="750.76" y1="562" x2="764.76" y2="562" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="566" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C4_SCL</text>
+<text x="742.76" y="584" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">4</text>
+<line x1="750.76" y1="580" x2="764.76" y2="580" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="584" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C4_SDA</text>
+<rect x="919.3199999999999" y="488" width="120" height="102" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="979.3199999999999" y="506" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J5  数传 4P</text>
+<text x="1031.32" y="530" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1039.32" y1="526" x2="1053.32" y2="526" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1057.32" y="530" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V5P</text>
+<text x="1031.32" y="548" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1039.32" y1="544" x2="1053.32" y2="544" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1057.32" y="548" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<text x="1031.32" y="566" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">3</text>
+<line x1="1039.32" y1="562" x2="1053.32" y2="562" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1057.32" y="566" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART3_TX</text>
+<text x="1031.32" y="584" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">4</text>
+<line x1="1039.32" y1="580" x2="1053.32" y2="580" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1057.32" y="584" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART3_RX</text>
+<rect x="1214.6999999999998" y="488" width="120" height="120" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1274.6999999999998" y="506" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J12  备用 UART 5P</text>
+<text x="1326.6999999999998" y="530" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1334.6999999999998" y1="526" x2="1348.6999999999998" y2="526" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1352.6999999999998" y="530" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">UART7_TX</text>
+<text x="1326.6999999999998" y="548" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1334.6999999999998" y1="544" x2="1348.6999999999998" y2="544" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1352.6999999999998" y="548" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">UART7_RX</text>
+<text x="1326.6999999999998" y="566" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">3</text>
+<line x1="1334.6999999999998" y1="562" x2="1348.6999999999998" y2="562" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1352.6999999999998" y="566" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">UART8_TX</text>
+<text x="1326.6999999999998" y="584" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">4</text>
+<line x1="1334.6999999999998" y1="580" x2="1348.6999999999998" y2="580" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1352.6999999999998" y="584" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">UART8_RX</text>
+<text x="1326.6999999999998" y="602" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">5</text>
+<line x1="1334.6999999999998" y1="598" x2="1348.6999999999998" y2="598" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1352.6999999999998" y="602" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+</svg>

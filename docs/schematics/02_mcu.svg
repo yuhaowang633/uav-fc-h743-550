@@ -1,0 +1,422 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="970" style="background:#f7f5f2">
+<text x="40" y="28" font-size="18" font-family="sans-serif" font-weight="bold" fill="#222">02_mcu · 引脚/网络对照</text>
+<rect x="40" y="40" width="120" height="390" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">U1  STM32H743VIT6  (1/4)</text>
+<text x="152" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VDD</text>
+<line x1="160" y1="78" x2="174" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="82" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="152" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VSS</text>
+<line x1="160" y1="96" x2="174" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<text x="152" y="118" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VDDA</text>
+<line x1="160" y1="114" x2="174" y2="114" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="118" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3A</text>
+<text x="152" y="136" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VREF+</text>
+<line x1="160" y1="132" x2="174" y2="132" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="136" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3A</text>
+<text x="152" y="154" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VBAT</text>
+<line x1="160" y1="150" x2="174" y2="150" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="154" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="152" y="172" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VCAP1</text>
+<line x1="160" y1="168" x2="174" y2="168" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="172" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">VCAP1</text>
+<text x="152" y="190" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VCAP2</text>
+<line x1="160" y1="186" x2="174" y2="186" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="190" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">VCAP2</text>
+<text x="152" y="208" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">NRST</text>
+<line x1="160" y1="204" x2="174" y2="204" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="208" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">NRST</text>
+<text x="152" y="226" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">BOOT0</text>
+<line x1="160" y1="222" x2="174" y2="222" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="226" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">BOOT0</text>
+<text x="152" y="244" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PDR_ON</text>
+<line x1="160" y1="240" x2="174" y2="240" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="244" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="152" y="262" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PH0</text>
+<line x1="160" y1="258" x2="174" y2="258" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="262" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">HSE_IN</text>
+<text x="152" y="280" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PH1</text>
+<line x1="160" y1="276" x2="174" y2="276" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="280" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">HSE_OUT</text>
+<text x="152" y="298" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC14</text>
+<line x1="160" y1="294" x2="174" y2="294" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="298" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LSE_XIN</text>
+<text x="152" y="316" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC15</text>
+<line x1="160" y1="312" x2="174" y2="312" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="316" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LSE_XOUT</text>
+<text x="152" y="334" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA5</text>
+<line x1="160" y1="330" x2="174" y2="330" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="334" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI1_SCK</text>
+<text x="152" y="352" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA6</text>
+<line x1="160" y1="348" x2="174" y2="348" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="352" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI1_MISO</text>
+<text x="152" y="370" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA7</text>
+<line x1="160" y1="366" x2="174" y2="366" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="370" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI1_MOSI</text>
+<text x="152" y="388" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA4</text>
+<line x1="160" y1="384" x2="174" y2="384" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="388" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">IMU1_CS</text>
+<text x="152" y="406" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB12</text>
+<line x1="160" y1="402" x2="174" y2="402" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="406" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">IMU1_DRDY</text>
+<text x="152" y="424" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD3</text>
+<line x1="160" y1="420" x2="174" y2="420" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="424" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI2_SCK</text>
+<rect x="335.38" y="40" width="120" height="390" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="395.38" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">U1  STM32H743VIT6  (2/4)</text>
+<text x="447.38" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC2</text>
+<line x1="455.38" y1="78" x2="469.38" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI2_MISO</text>
+<text x="447.38" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC3</text>
+<line x1="455.38" y1="96" x2="469.38" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="100" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI2_MOSI</text>
+<text x="447.38" y="118" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC4</text>
+<line x1="455.38" y1="114" x2="469.38" y2="114" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="118" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">IMU2_CS</text>
+<text x="447.38" y="136" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB13</text>
+<line x1="455.38" y1="132" x2="469.38" y2="132" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="136" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">IMU2_DRDY</text>
+<text x="447.38" y="154" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE2</text>
+<line x1="455.38" y1="150" x2="469.38" y2="150" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="154" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI4_SCK</text>
+<text x="447.38" y="172" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE5</text>
+<line x1="455.38" y1="168" x2="469.38" y2="168" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="172" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI4_MISO</text>
+<text x="447.38" y="190" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE6</text>
+<line x1="455.38" y1="186" x2="469.38" y2="186" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="190" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI4_MOSI</text>
+<text x="447.38" y="208" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE4</text>
+<line x1="455.38" y1="204" x2="469.38" y2="204" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="208" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">OSD_CS</text>
+<text x="447.38" y="226" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB8</text>
+<line x1="455.38" y1="222" x2="469.38" y2="222" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="226" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C1_SCL</text>
+<text x="447.38" y="244" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB7</text>
+<line x1="455.38" y1="240" x2="469.38" y2="240" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="244" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C1_SDA</text>
+<text x="447.38" y="262" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB10</text>
+<line x1="455.38" y1="258" x2="469.38" y2="258" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="262" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C2_SCL</text>
+<text x="447.38" y="280" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB11</text>
+<line x1="455.38" y1="276" x2="469.38" y2="276" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="280" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C2_SDA</text>
+<text x="447.38" y="298" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD12</text>
+<line x1="455.38" y1="294" x2="469.38" y2="294" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="298" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C4_SCL</text>
+<text x="447.38" y="316" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD13</text>
+<line x1="455.38" y1="312" x2="469.38" y2="312" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="316" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">I2C4_SDA</text>
+<text x="447.38" y="334" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB6</text>
+<line x1="455.38" y1="330" x2="469.38" y2="330" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="334" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART1_TX</text>
+<text x="447.38" y="352" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA10</text>
+<line x1="455.38" y1="348" x2="469.38" y2="348" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="352" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART1_RX</text>
+<text x="447.38" y="370" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD5</text>
+<line x1="455.38" y1="366" x2="469.38" y2="366" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="370" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART2_TX</text>
+<text x="447.38" y="388" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA3</text>
+<line x1="455.38" y1="384" x2="469.38" y2="384" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="388" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART2_RX</text>
+<text x="447.38" y="406" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD8</text>
+<line x1="455.38" y1="402" x2="469.38" y2="402" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="406" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART3_TX</text>
+<text x="447.38" y="424" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD9</text>
+<line x1="455.38" y1="420" x2="469.38" y2="420" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="424" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART3_RX</text>
+<rect x="630.76" y="40" width="120" height="390" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="690.76" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">U1  STM32H743VIT6  (3/4)</text>
+<text x="742.76" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC6</text>
+<line x1="750.76" y1="78" x2="764.76" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART6_TX</text>
+<text x="742.76" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC7</text>
+<line x1="750.76" y1="96" x2="764.76" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="100" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART6_RX</text>
+<text x="742.76" y="118" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE8</text>
+<line x1="750.76" y1="114" x2="764.76" y2="114" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="118" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">UART7_TX</text>
+<text x="742.76" y="136" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE7</text>
+<line x1="750.76" y1="132" x2="764.76" y2="132" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="136" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">UART7_RX</text>
+<text x="742.76" y="154" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE1</text>
+<line x1="750.76" y1="150" x2="764.76" y2="150" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="154" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">UART8_TX</text>
+<text x="742.76" y="172" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE0</text>
+<line x1="750.76" y1="168" x2="764.76" y2="168" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="172" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">UART8_RX</text>
+<text x="742.76" y="190" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB3</text>
+<line x1="750.76" y1="186" x2="764.76" y2="186" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="190" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI3_SCK</text>
+<text x="742.76" y="208" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB4</text>
+<line x1="750.76" y1="204" x2="764.76" y2="204" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="208" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI3_MISO</text>
+<text x="742.76" y="226" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB5</text>
+<line x1="750.76" y1="222" x2="764.76" y2="222" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="226" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI3_MOSI</text>
+<text x="742.76" y="244" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB15</text>
+<line x1="750.76" y1="240" x2="764.76" y2="240" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="244" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">FLOW_CS</text>
+<text x="742.76" y="262" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC12</text>
+<line x1="750.76" y1="258" x2="764.76" y2="258" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="262" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_CK</text>
+<text x="742.76" y="280" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD2</text>
+<line x1="750.76" y1="276" x2="764.76" y2="276" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="280" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_CMD</text>
+<text x="742.76" y="298" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC8</text>
+<line x1="750.76" y1="294" x2="764.76" y2="294" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="298" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D0</text>
+<text x="742.76" y="316" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC9</text>
+<line x1="750.76" y1="312" x2="764.76" y2="312" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="316" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D1</text>
+<text x="742.76" y="334" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC10</text>
+<line x1="750.76" y1="330" x2="764.76" y2="330" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="334" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D2</text>
+<text x="742.76" y="352" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC11</text>
+<line x1="750.76" y1="348" x2="764.76" y2="348" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="352" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SDMMC1_D3</text>
+<text x="742.76" y="370" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE15</text>
+<line x1="750.76" y1="366" x2="764.76" y2="366" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="370" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SD_CD</text>
+<text x="742.76" y="388" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA11</text>
+<line x1="750.76" y1="384" x2="764.76" y2="384" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="388" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USB_DM</text>
+<text x="742.76" y="406" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA12</text>
+<line x1="750.76" y1="402" x2="764.76" y2="402" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="406" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USB_DP</text>
+<text x="742.76" y="424" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA9</text>
+<line x1="750.76" y1="420" x2="764.76" y2="420" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="424" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USB_VBUS_SENSE</text>
+<rect x="960.24" y="40" width="120" height="372" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1020.24" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">U1  STM32H743VIT6  (4/4)</text>
+<text x="1072.24" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA13</text>
+<line x1="1080.24" y1="78" x2="1094.24" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SWDIO</text>
+<text x="1072.24" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA14</text>
+<line x1="1080.24" y1="96" x2="1094.24" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="100" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SWCLK</text>
+<text x="1072.24" y="118" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE9</text>
+<line x1="1080.24" y1="114" x2="1094.24" y2="114" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="118" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">MOTOR1</text>
+<text x="1072.24" y="136" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE11</text>
+<line x1="1080.24" y1="132" x2="1094.24" y2="132" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="136" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">MOTOR2</text>
+<text x="1072.24" y="154" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE13</text>
+<line x1="1080.24" y1="150" x2="1094.24" y2="150" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="154" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">MOTOR3</text>
+<text x="1072.24" y="172" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE14</text>
+<line x1="1080.24" y1="168" x2="1094.24" y2="168" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="172" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">MOTOR4</text>
+<text x="1072.24" y="190" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB0</text>
+<line x1="1080.24" y1="186" x2="1094.24" y2="186" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="190" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">BUZZER</text>
+<text x="1072.24" y="208" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD10</text>
+<line x1="1080.24" y1="204" x2="1094.24" y2="204" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="208" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LED_RED</text>
+<text x="1072.24" y="226" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD11</text>
+<line x1="1080.24" y1="222" x2="1094.24" y2="222" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="226" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LED_BLUE</text>
+<text x="1072.24" y="244" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE12</text>
+<line x1="1080.24" y1="240" x2="1094.24" y2="240" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="244" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SAFETY_SW</text>
+<text x="1072.24" y="262" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PE3</text>
+<line x1="1080.24" y1="258" x2="1094.24" y2="258" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="262" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">PWR_5V_EN</text>
+<text x="1072.24" y="280" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PD15</text>
+<line x1="1080.24" y1="276" x2="1094.24" y2="276" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="280" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">PWR_5V_OC</text>
+<text x="1072.24" y="298" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB2</text>
+<line x1="1080.24" y1="294" x2="1094.24" y2="294" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="298" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SENS_3V3_EN</text>
+<text x="1072.24" y="316" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC0</text>
+<line x1="1080.24" y1="312" x2="1094.24" y2="312" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="316" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">VBAT_SENSE</text>
+<text x="1072.24" y="334" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PA2</text>
+<line x1="1080.24" y1="330" x2="1094.24" y2="330" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="334" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">ADC_SPARE1</text>
+<text x="1072.24" y="352" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC5</text>
+<line x1="1080.24" y1="348" x2="1094.24" y2="348" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="352" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">ADC_SPARE2</text>
+<text x="1072.24" y="370" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB1</text>
+<line x1="1080.24" y1="366" x2="1094.24" y2="366" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="370" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">ADC_SPARE3</text>
+<text x="1072.24" y="388" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PC1</text>
+<line x1="1080.24" y1="384" x2="1094.24" y2="384" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="388" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">ADC_SPARE4</text>
+<text x="1072.24" y="406" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">PB9</text>
+<line x1="1080.24" y1="402" x2="1094.24" y2="402" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1098.24" y="406" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">HEATER</text>
+<rect x="1269.26" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1329.26" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C23  2.2µF</text>
+<text x="1381.26" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1389.26" y1="78" x2="1403.26" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1407.26" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">VCAP1</text>
+<text x="1381.26" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1389.26" y1="96" x2="1403.26" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1407.26" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="40" y="480" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="498" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C24  2.2µF</text>
+<text x="152" y="522" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="160" y1="518" x2="174" y2="518" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="522" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">VCAP2</text>
+<text x="152" y="540" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="160" y1="536" x2="174" y2="536" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="540" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="308.1" y="480" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="368.1" y="498" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C25  100nF</text>
+<text x="420.1" y="522" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="428.1" y1="518" x2="442.1" y2="518" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="446.1" y="522" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="420.1" y="540" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="428.1" y1="536" x2="442.1" y2="536" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="446.1" y="540" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="562.5600000000001" y="480" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="622.5600000000001" y="498" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C26  100nF</text>
+<text x="674.5600000000001" y="522" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="682.5600000000001" y1="518" x2="696.5600000000001" y2="518" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="700.5600000000001" y="522" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="674.5600000000001" y="540" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="682.5600000000001" y1="536" x2="696.5600000000001" y2="536" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="700.5600000000001" y="540" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="817.0200000000001" y="480" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="877.0200000000001" y="498" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C27  100nF</text>
+<text x="929.0200000000001" y="522" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="937.0200000000001" y1="518" x2="951.0200000000001" y2="518" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="955.0200000000001" y="522" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="929.0200000000001" y="540" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="937.0200000000001" y1="536" x2="951.0200000000001" y2="536" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="955.0200000000001" y="540" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="1071.48" y="480" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1131.48" y="498" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C28  100nF</text>
+<text x="1183.48" y="522" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1191.48" y1="518" x2="1205.48" y2="518" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1209.48" y="522" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="1183.48" y="540" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1191.48" y1="536" x2="1205.48" y2="536" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1209.48" y="540" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="40" y="596" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="614" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C29  100nF</text>
+<text x="152" y="638" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="160" y1="634" x2="174" y2="634" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="638" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="152" y="656" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="160" y1="652" x2="174" y2="652" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="656" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="294.46000000000004" y="596" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="354.46000000000004" y="614" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C30  100nF</text>
+<text x="406.46000000000004" y="638" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="414.46000000000004" y1="634" x2="428.46000000000004" y2="634" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="432.46000000000004" y="638" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="406.46000000000004" y="656" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="414.46000000000004" y1="652" x2="428.46000000000004" y2="652" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="432.46000000000004" y="656" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="548.9200000000001" y="596" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="608.9200000000001" y="614" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C31  100nF</text>
+<text x="660.9200000000001" y="638" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="668.9200000000001" y1="634" x2="682.9200000000001" y2="634" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="686.9200000000001" y="638" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="660.9200000000001" y="656" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="668.9200000000001" y1="652" x2="682.9200000000001" y2="652" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="686.9200000000001" y="656" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="803.3800000000001" y="596" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="863.3800000000001" y="614" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C32  100nF</text>
+<text x="915.3800000000001" y="638" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="923.3800000000001" y1="634" x2="937.3800000000001" y2="634" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="941.3800000000001" y="638" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="915.3800000000001" y="656" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="923.3800000000001" y1="652" x2="937.3800000000001" y2="652" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="941.3800000000001" y="656" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="1057.8400000000001" y="596" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1117.8400000000001" y="614" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C33  10µF</text>
+<text x="1169.8400000000001" y="638" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1177.8400000000001" y1="634" x2="1191.8400000000001" y2="634" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1195.8400000000001" y="638" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="1169.8400000000001" y="656" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1177.8400000000001" y1="652" x2="1191.8400000000001" y2="652" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1195.8400000000001" y="656" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="40" y="712" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="730" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">Y1  16MHz</text>
+<text x="152" y="754" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="160" y1="750" x2="174" y2="750" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="754" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">HSE_IN</text>
+<text x="152" y="772" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="160" y1="768" x2="174" y2="768" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="772" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">HSE_OUT</text>
+<rect x="321.74" y="712" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="381.74" y="730" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C34  18pF</text>
+<text x="433.74" y="754" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="441.74" y1="750" x2="455.74" y2="750" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="459.74" y="754" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">HSE_IN</text>
+<text x="433.74" y="772" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="441.74" y1="768" x2="455.74" y2="768" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="459.74" y="772" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="596.6600000000001" y="712" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="656.6600000000001" y="730" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C35  18pF</text>
+<text x="708.6600000000001" y="754" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="716.6600000000001" y1="750" x2="730.6600000000001" y2="750" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="734.6600000000001" y="754" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">HSE_OUT</text>
+<text x="708.6600000000001" y="772" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="716.6600000000001" y1="768" x2="730.6600000000001" y2="768" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="734.6600000000001" y="772" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="878.4000000000001" y="712" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="938.4000000000001" y="730" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">Y2  32.768kHz</text>
+<text x="990.4000000000001" y="754" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="998.4000000000001" y1="750" x2="1012.4000000000001" y2="750" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1016.4000000000001" y="754" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LSE_XIN</text>
+<text x="990.4000000000001" y="772" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="998.4000000000001" y1="768" x2="1012.4000000000001" y2="768" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1016.4000000000001" y="772" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LSE_XOUT</text>
+<rect x="1166.96" y="712" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1226.96" y="730" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C36  10pF</text>
+<text x="1278.96" y="754" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1286.96" y1="750" x2="1300.96" y2="750" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1304.96" y="754" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LSE_XIN</text>
+<text x="1278.96" y="772" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1286.96" y1="768" x2="1300.96" y2="768" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1304.96" y="772" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="40" y="828" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="846" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C37  10pF</text>
+<text x="152" y="870" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="160" y1="866" x2="174" y2="866" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="870" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LSE_XOUT</text>
+<text x="152" y="888" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="160" y1="884" x2="174" y2="884" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="888" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="328.56" y="828" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="388.56" y="846" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R13  10k</text>
+<text x="440.56" y="870" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="448.56" y1="866" x2="462.56" y2="866" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="466.56" y="870" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="440.56" y="888" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="448.56" y1="884" x2="462.56" y2="884" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="466.56" y="888" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">NRST</text>
+<rect x="589.8399999999999" y="828" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="649.8399999999999" y="846" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C38  100nF</text>
+<text x="701.8399999999999" y="870" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="709.8399999999999" y1="866" x2="723.8399999999999" y2="866" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="727.8399999999999" y="870" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">NRST</text>
+<text x="701.8399999999999" y="888" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="709.8399999999999" y1="884" x2="723.8399999999999" y2="884" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="727.8399999999999" y="888" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="851.1199999999999" y="828" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="911.1199999999999" y="846" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R14  10k</text>
+<text x="963.1199999999999" y="870" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="971.1199999999999" y1="866" x2="985.1199999999999" y2="866" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="989.1199999999999" y="870" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">BOOT0</text>
+<text x="963.1199999999999" y="888" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="971.1199999999999" y1="884" x2="985.1199999999999" y2="884" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="989.1199999999999" y="888" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="1119.2199999999998" y="828" width="120" height="102" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1179.2199999999998" y="846" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J11  SWD 4P</text>
+<text x="1231.2199999999998" y="870" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1239.2199999999998" y1="866" x2="1253.2199999999998" y2="866" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1257.2199999999998" y="870" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="1231.2199999999998" y="888" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1239.2199999999998" y1="884" x2="1253.2199999999998" y2="884" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1257.2199999999998" y="888" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SWDIO</text>
+<text x="1231.2199999999998" y="906" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">3</text>
+<line x1="1239.2199999999998" y1="902" x2="1253.2199999999998" y2="902" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1257.2199999999998" y="906" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SWCLK</text>
+<text x="1231.2199999999998" y="924" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">4</text>
+<line x1="1239.2199999999998" y1="920" x2="1253.2199999999998" y2="920" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1257.2199999999998" y="924" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+</svg>

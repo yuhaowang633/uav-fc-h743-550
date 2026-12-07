@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="396" style="background:#f7f5f2">
+<text x="40" y="28" font-size="18" font-family="sans-serif" font-weight="bold" fill="#222">06_gpio_aux · 引脚/网络对照</text>
+<rect x="40" y="40" width="120" height="84" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">Q1  S8050</text>
+<text x="152" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">B</text>
+<line x1="160" y1="78" x2="174" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">BUZZER_B</text>
+<text x="152" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">C</text>
+<line x1="160" y1="96" x2="174" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="100" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">BUZZER_C</text>
+<text x="152" y="118" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">E</text>
+<line x1="160" y1="114" x2="174" y2="114" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="118" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="328.56" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="388.56" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R33  1k</text>
+<text x="440.56" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="448.56" y1="78" x2="462.56" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="466.56" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">BUZZER</text>
+<text x="440.56" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="448.56" y1="96" x2="462.56" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="466.56" y="100" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">BUZZER_B</text>
+<rect x="617.12" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="677.12" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">BZ1  蜂鸣器 2P</text>
+<text x="729.12" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="737.12" y1="78" x2="751.12" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="755.12" y="82" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V5</text>
+<text x="729.12" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="737.12" y1="96" x2="751.12" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="755.12" y="100" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">BUZZER_C</text>
+<rect x="905.6800000000001" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="965.6800000000001" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">D4  1N4148</text>
+<text x="1017.6800000000001" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1025.68" y1="78" x2="1039.68" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1043.68" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">BUZZER_C</text>
+<text x="1017.6800000000001" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1025.68" y1="96" x2="1039.68" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1043.68" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V5</text>
+<rect x="1194.24" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1254.24" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">D5  红色 LED</text>
+<text x="1306.24" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">A</text>
+<line x1="1314.24" y1="78" x2="1328.24" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1332.24" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LED_RED_A</text>
+<text x="1306.24" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">K</text>
+<line x1="1314.24" y1="96" x2="1328.24" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1332.24" y="100" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LED_RED</text>
+<rect x="40" y="174" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="192" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">D6  蓝色 LED</text>
+<text x="152" y="216" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">A</text>
+<line x1="160" y1="212" x2="174" y2="212" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="216" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LED_BLUE_A</text>
+<text x="152" y="234" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">K</text>
+<line x1="160" y1="230" x2="174" y2="230" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="234" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LED_BLUE</text>
+<rect x="342.2" y="174" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="402.2" y="192" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R34  1k</text>
+<text x="454.2" y="216" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="462.2" y1="212" x2="476.2" y2="212" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="480.2" y="216" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="454.2" y="234" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="462.2" y1="230" x2="476.2" y2="230" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="480.2" y="234" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LED_RED_A</text>
+<rect x="637.5799999999999" y="174" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="697.5799999999999" y="192" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R35  1k</text>
+<text x="749.5799999999999" y="216" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="757.5799999999999" y1="212" x2="771.5799999999999" y2="212" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="775.5799999999999" y="216" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="749.5799999999999" y="234" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="757.5799999999999" y1="230" x2="771.5799999999999" y2="230" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="775.5799999999999" y="234" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">LED_BLUE_A</text>
+<rect x="939.78" y="174" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="999.78" y="192" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J10  安全开关 2P</text>
+<text x="1051.78" y="216" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1059.78" y1="212" x2="1073.78" y2="212" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1077.78" y="216" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SAFETY_SW</text>
+<text x="1051.78" y="234" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1059.78" y1="230" x2="1073.78" y2="230" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1077.78" y="234" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="1235.1599999999999" y="174" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1295.1599999999999" y="192" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R36  10k</text>
+<text x="1347.1599999999999" y="216" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1355.1599999999999" y1="212" x2="1369.1599999999999" y2="212" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1373.1599999999999" y="216" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SAFETY_SW</text>
+<text x="1347.1599999999999" y="234" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1355.1599999999999" y1="230" x2="1369.1599999999999" y2="230" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1373.1599999999999" y="234" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<rect x="40" y="290" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="308" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R29  33Ω</text>
+<text x="152" y="332" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="160" y1="328" x2="174" y2="328" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="332" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">MOTOR1</text>
+<text x="152" y="350" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="160" y1="346" x2="174" y2="346" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="350" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">ESC_M1</text>
+<rect x="314.92" y="290" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="374.92" y="308" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R30  33Ω</text>
+<text x="426.92" y="332" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="434.92" y1="328" x2="448.92" y2="328" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="452.92" y="332" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">MOTOR2</text>
+<text x="426.92" y="350" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="434.92" y1="346" x2="448.92" y2="346" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="452.92" y="350" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">ESC_M2</text>
+<rect x="589.84" y="290" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="649.84" y="308" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R31  33Ω</text>
+<text x="701.84" y="332" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="709.84" y1="328" x2="723.84" y2="328" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="727.84" y="332" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">MOTOR3</text>
+<text x="701.84" y="350" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="709.84" y1="346" x2="723.84" y2="346" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="727.84" y="350" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">ESC_M3</text>
+<rect x="864.76" y="290" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="924.76" y="308" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R32  33Ω</text>
+<text x="976.76" y="332" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="984.76" y1="328" x2="998.76" y2="328" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1002.76" y="332" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">MOTOR4</text>
+<text x="976.76" y="350" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="984.76" y1="346" x2="998.76" y2="346" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1002.76" y="350" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">ESC_M4</text>
+</svg>

@@ -1,0 +1,40 @@
+# 06_gpio_aux 连接表
+
+## 按元件
+
+- **Q1** (S8050, SOT-23)：B→BUZZER_B；C→BUZZER_C；E→GND
+- **R33** (1k, 0603)：1→BUZZER；2→BUZZER_B
+- **BZ1** (蜂鸣器 2P, PAD2)：1→V5；2→BUZZER_C
+- **D4** (1N4148, SOD-123)：1→BUZZER_C；2→V5
+- **D5** (红色 LED, 0603-LED)：A→LED_RED_A；K→LED_RED
+- **D6** (蓝色 LED, 0603-LED)：A→LED_BLUE_A；K→LED_BLUE
+- **R34** (1k, 0603)：1→V3；2→LED_RED_A
+- **R35** (1k, 0603)：1→V3；2→LED_BLUE_A
+- **J10** (安全开关 2P, JST-GH2)：1→SAFETY_SW；2→GND
+- **R36** (10k, 0603)：1→SAFETY_SW；2→V3
+- **R29** (33Ω, 0603)：1→MOTOR1；2→ESC_M1
+- **R30** (33Ω, 0603)：1→MOTOR2；2→ESC_M2
+- **R31** (33Ω, 0603)：1→MOTOR3；2→ESC_M3
+- **R32** (33Ω, 0603)：1→MOTOR4；2→ESC_M4
+
+## 按网络
+
+- **BUZZER**：R33.1
+- **BUZZER_B**：Q1.B, R33.2
+- **BUZZER_C**：Q1.C, BZ1.2, D4.1
+- **ESC_M1**：R29.2
+- **ESC_M2**：R30.2
+- **ESC_M3**：R31.2
+- **ESC_M4**：R32.2
+- **GND**：Q1.E, J10.2
+- **LED_BLUE**：D6.K
+- **LED_BLUE_A**：D6.A, R35.2
+- **LED_RED**：D5.K
+- **LED_RED_A**：D5.A, R34.2
+- **MOTOR1**：R29.1
+- **MOTOR2**：R30.1
+- **MOTOR3**：R31.1
+- **MOTOR4**：R32.1
+- **SAFETY_SW**：J10.1, R36.1
+- **V3**：R34.1, R35.1, R36.2
+- **V5**：BZ1.1, D4.2

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="594" style="background:#f7f5f2">
+<text x="40" y="28" font-size="18" font-family="sans-serif" font-weight="bold" fill="#222">04_osd_video · 引脚/网络对照</text>
+<rect x="40" y="40" width="120" height="210" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">U6  AT7456E</text>
+<text x="152" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VDD</text>
+<line x1="160" y1="78" x2="174" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="82" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="152" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">GND</text>
+<line x1="160" y1="96" x2="174" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<text x="152" y="118" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">SCLK</text>
+<line x1="160" y1="114" x2="174" y2="114" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="118" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI4_SCK</text>
+<text x="152" y="136" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">SDIN</text>
+<line x1="160" y1="132" x2="174" y2="132" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="136" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI4_MOSI</text>
+<text x="152" y="154" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">SDOUT</text>
+<line x1="160" y1="150" x2="174" y2="150" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="154" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">SPI4_MISO</text>
+<text x="152" y="172" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">CS</text>
+<line x1="160" y1="168" x2="174" y2="168" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="172" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">OSD_CS</text>
+<text x="152" y="190" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VIN</text>
+<line x1="160" y1="186" x2="174" y2="186" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="190" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">CVBS_IN</text>
+<text x="152" y="208" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">VOUT</text>
+<line x1="160" y1="204" x2="174" y2="204" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="208" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">CVBS_OUT</text>
+<text x="152" y="226" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">XIN</text>
+<line x1="160" y1="222" x2="174" y2="222" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="226" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">OSC27_IN</text>
+<text x="152" y="244" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">XOUT</text>
+<line x1="160" y1="240" x2="174" y2="240" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="244" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">OSC27_OUT</text>
+<rect x="335.38" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="395.38" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R19  10k</text>
+<text x="447.38" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="455.38" y1="78" x2="469.38" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">OSD_CS</text>
+<text x="447.38" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="455.38" y1="96" x2="469.38" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<rect x="610.3" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="670.3" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C47  100nF</text>
+<text x="722.3" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="730.3" y1="78" x2="744.3" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="748.3" y="82" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="722.3" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="730.3" y1="96" x2="744.3" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="748.3" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="864.76" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="924.76" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C48  10µF</text>
+<text x="976.76" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="984.76" y1="78" x2="998.76" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1002.76" y="82" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V3</text>
+<text x="976.76" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="984.76" y1="96" x2="998.76" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1002.76" y="100" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="1119.22" y="40" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1179.22" y="58" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">Y3  27MHz</text>
+<text x="1231.22" y="82" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1239.22" y1="78" x2="1253.22" y2="78" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1257.22" y="82" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">OSC27_IN</text>
+<text x="1231.22" y="100" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1239.22" y1="96" x2="1253.22" y2="96" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1257.22" y="100" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">OSC27_OUT</text>
+<rect x="40" y="300" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C45  18pF</text>
+<text x="152" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="160" y1="338" x2="174" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="342" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">OSC27_IN</text>
+<text x="152" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="160" y1="356" x2="174" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="360" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="328.56" y="300" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="388.56" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C46  18pF</text>
+<text x="440.56" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="448.56" y1="338" x2="462.56" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="466.56" y="342" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">OSC27_OUT</text>
+<text x="440.56" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="448.56" y1="356" x2="462.56" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="466.56" y="360" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="623.94" y="300" width="120" height="84" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="683.94" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J7  摄像头 3P</text>
+<text x="735.94" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="743.94" y1="338" x2="757.94" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="761.94" y="342" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V5P</text>
+<text x="735.94" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="743.94" y1="356" x2="757.94" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="761.94" y="360" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<text x="735.94" y="378" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">3</text>
+<line x1="743.94" y1="374" x2="757.94" y2="374" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="761.94" y="378" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">CAM_CVBS</text>
+<rect x="912.5" y="300" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="972.5" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C49  0.1µF</text>
+<text x="1024.5" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1032.5" y1="338" x2="1046.5" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1050.5" y="342" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">CAM_CVBS</text>
+<text x="1024.5" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1032.5" y1="356" x2="1046.5" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1050.5" y="360" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">CVBS_IN</text>
+<rect x="1201.06" y="300" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="1261.06" y="318" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R20  75Ω</text>
+<text x="1313.06" y="342" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="1321.06" y1="338" x2="1335.06" y2="338" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1339.06" y="342" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">CVBS_IN</text>
+<text x="1313.06" y="360" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="1321.06" y1="356" x2="1335.06" y2="356" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="1339.06" y="360" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<rect x="40" y="434" width="120" height="120" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="100.0" y="452" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">J6  VTX 5P</text>
+<text x="152" y="476" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="160" y1="472" x2="174" y2="472" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="476" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">V5P</text>
+<text x="152" y="494" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="160" y1="490" x2="174" y2="490" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="494" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+<text x="152" y="512" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">3</text>
+<line x1="160" y1="508" x2="174" y2="508" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="512" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">VTX_VIDEO</text>
+<text x="152" y="530" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">4</text>
+<line x1="160" y1="526" x2="174" y2="526" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="530" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART6_TX</text>
+<text x="152" y="548" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">5</text>
+<line x1="160" y1="544" x2="174" y2="544" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="178" y="548" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">USART6_RX</text>
+<rect x="335.38" y="434" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="395.38" y="452" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">C50  0.1µF</text>
+<text x="447.38" y="476" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="455.38" y1="472" x2="469.38" y2="472" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="476" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">CVBS_OUT</text>
+<text x="447.38" y="494" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="455.38" y1="490" x2="469.38" y2="490" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="473.38" y="494" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">VTX_VIDEO</text>
+<rect x="630.76" y="434" width="120" height="66" rx="4" fill="#fffde7" stroke="#8a2b2b" stroke-width="1.6"/>
+<text x="690.76" y="452" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#222" font-weight="bold">R21  75Ω</text>
+<text x="742.76" y="476" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">1</text>
+<line x1="750.76" y1="472" x2="764.76" y2="472" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="476" font-size="11" font-family="sans-serif" fill="#0b3d91" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">CVBS_OUT</text>
+<text x="742.76" y="494" font-size="11" font-family="sans-serif" text-anchor="end" fill="#333">2</text>
+<line x1="750.76" y1="490" x2="764.76" y2="490" stroke="#8a2b2b" stroke-width="1.2"/>
+<text x="768.76" y="494" font-size="11" font-family="sans-serif" fill="#b00000" paint-order="stroke" stroke="#f7f5f2" stroke-width="2.5">GND</text>
+</svg>

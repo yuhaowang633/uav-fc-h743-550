@@ -1,0 +1,21 @@
+# EasyEDA / editor backups
+*.bak
+*bak*
+*~
+*.tmp
+.history/
+.autosave/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Node (docs tooling)
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+
+# Local exports
+*.zip
