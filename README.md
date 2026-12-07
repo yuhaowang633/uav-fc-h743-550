@@ -72,8 +72,10 @@ docs/bom.csv            物料清单
 
 ## License
 
-本项目采用 **CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0)**，详见 [LICENSE](LICENSE)。
+本项目采用 **CERN Open Hardware Licence Version 2 – Strongly Reciprocal (CERN-OHL-S-2.0)**，详见 [LICENSE](LICENSE)。
+
+这是一份**强互惠**许可证：任何人修改、衍生或基于本设计制作硬件，都必须以同样的 CERN-OHL-S 许可证公开其设计文件，不能闭源复制。选择它是因为本项目将用于比赛，需要保证设计始终保持开源、防止被他人闭源套用。
 
 ---
 
-*English: A work-in-progress STM32H743VIT6 flight controller for a 550mm quadcopter, designed in JLCEDA Pro with PX4 firmware, analog VTX and onboard AT7456E OSD. Schematics are being drawn module by module; PCB layout has not started. Licensed under CERN-OHL-P-2.0.*
+*English: A work-in-progress STM32H743VIT6 flight controller for a 550mm quadcopter, designed in JLCEDA Pro with PX4 firmware, analog VTX and onboard AT7456E OSD. Schematics are being drawn module by module; PCB layout has not started. Licensed under CERN-OHL-S-2.0 (strongly reciprocal).*
